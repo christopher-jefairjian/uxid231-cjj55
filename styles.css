@@ -1,3 +1,11 @@
+@font-face {
+    font-family: 'Redaction';
+    src: url('fonts/Redaction-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     --color-background: #f5f0e8;
     --color-foreground: #2f2925;
@@ -10,8 +18,18 @@
 
     --color-surface-light: #e8ddd0;
     --color-surface-medium: #cfb9a3;
-/* Used AI to help figure out the color scheme for the website and to make sure these colors pass the WCAG color contrast scale */ 
+
+    --font-size-small: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-large: 1.25rem;
+    --font-size-h2: 1.5rem;
+    --font-size-heading: 2.25rem;
+
+    /* Used AI to help figure out the color scheme for the website and to make
+       sure these colors pass the WCAG color contrast scale. Also used AI to help me 
+       figure out a proper font sizing */ 
 }
+
 
 /* 1. Type selectors - page-wide defaults */
 
@@ -19,14 +37,33 @@ body {
     /* base font, text color, and background for the whole site */
     background-color: var(--color-background);
     color: var(--color-foreground);
-
+    font-family: system-ui, 'Segoe UI', sans-serif;
+    font-size: var(--font-size-base);
+    line-height: 1.5;
 }
 
 h1,
 h2,
 h3 {
-    /* shared heading font and color */
+    /* heading font and color */
     color: var(--color-brand-dark);
+    font-family: 'Redaction', Arial, sans-serif;
+}
+
+h1 {
+    font-size: var(--font-size-heading);
+}
+
+h2 {
+    font-size: var(--font-size-h2);
+}
+
+h3 {
+    font-size: var(--font-size-large);
+}
+
+p {
+    max-width: 60ch;
 }
 
 a {

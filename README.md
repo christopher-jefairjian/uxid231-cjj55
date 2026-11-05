@@ -14,3 +14,5 @@ For Assignment #3 I used ChatGPT to review code I wrote and help me better under
 For Assignment #4 I used ChatGPT to help review my code and to help me understand certain terms and what they mean 
 
 For Assignment #5 I used ChatGPT to help review my code and give my some ideas on different color palletes that work nicely with eachother 
+
+For Assignment #6 I used ChatGPT to help me figure out some good font sizes to use 
