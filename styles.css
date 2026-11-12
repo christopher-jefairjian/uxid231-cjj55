@@ -98,13 +98,10 @@ nav a {
     text-decoration: none;
 }
 
-footer p {
-    /* small, muted footer text */
-    color: var(--color-foreground);
-    margin: 0;
-}
 
 footer {
+    max-width: 60rem;
+    margin-inline: auto;
     padding: 1rem 2rem;
 }
 
