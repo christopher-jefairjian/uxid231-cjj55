@@ -79,7 +79,11 @@ h3 {
 
 p {
     max-width: 60ch;
-    margin-inline: auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 a {
@@ -89,6 +93,22 @@ a {
     /* Used AI for text decoration underline, so that a user can indicate that it is a link when looking at the page. */
 }
 
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--color-surface-light);
+    padding: 1rem 2rem;
+}
+.menu-link {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+}
+/* I used AI to help apply positioning concepts from Lecture 8
+   to create a sticky header and position the menu icons.
+   AI also helped me understand how absolute positioning
+   and z-index work within my website. */
 
 /* 2. Combinators on type selectors - elements in a region */
 
@@ -96,6 +116,15 @@ nav a {
     /* nav links look different from body links */
     color: var(--color-brand-dark);
     text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    margin-bottom: 0.5rem;
 }
 
 
@@ -113,32 +142,22 @@ footer {
     color: var(--color-brand-dark);
 }
 
-.project-card {
+.project-card, .community-card {
     /* card surface for each project */
     background-color: var(--color-surface-light);
     margin-bottom: 2rem;
     padding: 1rem 2rem;
-    text-align: center;
-}
-
-.community-card {
-    background-color: var(--color-surface-light);
-    margin-bottom: 2rem;
-    padding: 1rem 2rem;
-    text-align: center;
+    text-align: left;
 }
 
 
 /* 4. Combinators involving classes */
 
-.project-card h3 {
+.project-card h3, .community-card h3 {
     /* project title inside a card */
     color: var(--color-brand);
 }
 
-.community-card h3 {
-    color: var(--color-brand);
-}
 
 nav a.current {
     color: var(--color-brand);
@@ -155,6 +174,7 @@ nav a.current {
     margin-bottom: 2rem;
     padding: 1rem 2rem;
     text-align: center;
+    min-height: 80vh;
 }
 
 
@@ -165,7 +185,8 @@ nav a:hover,
     color: var(--color-link-hover);
 }
 
-nav a:focus-visible,
+nav a:focus-visible, 
+.menu-link:focus-visible,
 .site-name a:focus-visible {
     outline: 2px solid var(--color-link);
     outline-offset: 2px;
