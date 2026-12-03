@@ -142,7 +142,7 @@ footer {
     color: var(--color-brand-dark);
 }
 
-.project-card, .community-card {
+.project-card {
     /* card surface for each project */
     background-color: var(--color-surface-light);
     margin-bottom: 2rem;
