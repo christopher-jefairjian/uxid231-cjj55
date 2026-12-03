@@ -153,7 +153,7 @@ footer {
 
 /* 4. Combinators involving classes */
 
-.project-card h3, .community-card h3 {
+.project-card h3 {
     /* project title inside a card */
     color: var(--color-brand);
 }
