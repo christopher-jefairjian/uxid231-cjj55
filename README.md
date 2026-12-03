@@ -16,3 +16,5 @@ For Assignment #4 I used ChatGPT to help review my code and to help me understan
 For Assignment #5 I used ChatGPT to help review my code and give my some ideas on different color palletes that work nicely with eachother 
 
 For Assignment #6 I used ChatGPT to help me figure out some good font sizes to use 
+
+For some of my final changes I used AI to help me with making the menu buttons which is further disclosed in my index.html
