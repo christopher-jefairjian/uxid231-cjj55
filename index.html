@@ -13,22 +13,19 @@
     <header>
         <p class="site-name"><a href="index.html">Christopher Jefairjian</a></p>
         
-        <a href="menu-open-index.html" class="menu-link">
-        <img
-            src="images/navigation-menu-open.png"
-            alt="Open navigation menu"
-            width="40"
-            height="40"
-        >
-        </a>
+<a href="#navigation" class="menu-link">
+    <img
+        src="images/navigation-menu-jump.png"
+        alt="Jump to navigation menu"
+        width="80"
+        height="40"
+    >
+</a>
 
-<!-- I used AI to help develop the open and close menu functionality,
-     primarily by learning how to use images as links between HTML pages.
-     Although a different method was demonstrated in class, I chose this
-     approach because I could fully understand the code, rely less on AI,
-     and use only concepts covered in the course notes. -->
     </header>
-
+<!-- I used AI to help generate the menu button image and
+     simplify the navigation using internal anchor links.
+    ->
 <main>
     <section id="hero">
         <h1>Hi, I'm Christopher Jefairjian</h1>
@@ -81,7 +78,7 @@
     </section>
     
     <section class="project-card">
-        <h3>Community Involvement</h2>
+        <h3>Community Involvement</h3>
         <p>
             Giving back has also been an important part of my experience. I've
             helped connect large food donations with organizations that could put
@@ -95,8 +92,18 @@
         </p>
     </section>
     </main>
-    <footer>
-        <p> &copy; 2026 Christopher Jefairjian.</p>
-    </footer>
+<footer>
+    <nav id="navigation" aria-label="Primary">
+        <ul>
+            <li><a href="index.html" class="current">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <p>&copy; 2026 Christopher Jefairjian.</p>
+</footer>
+
 </body>
 </html> 
