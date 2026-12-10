@@ -63,6 +63,7 @@ h3 {
     /* heading font and color */
     color: var(--color-brand-dark);
     font-family: 'Redaction', system-ui, Arial, sans-serif;
+    margin-bottom: 0.5rem;
 }
 
 h1 {
@@ -79,6 +80,7 @@ h3 {
 
 p {
     max-width: 60ch;
+    margin-top: 0.5rem;
 }
 
 img {
